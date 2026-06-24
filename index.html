@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Рахат — Управление сетью клиник</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="app">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">🦷</div>
+      <div class="logo-title">Рахат</div>
+      <div class="logo-sub">Стоматологическая сеть · с 1993</div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-section-label">Аналитика</div>
+      <button class="nav-item active" data-page="page-overview">
+        <span class="icon">📊</span> Обзор сети
+      </button>
+      <button class="nav-item" data-page="page-clinics">
+        <span class="icon">🏥</span> Клиники
+      </button>
+      <button class="nav-item" data-page="page-funnel">
+        <span class="icon">📈</span> Воронка
+      </button>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-section-label">Управление</div>
+      <button class="nav-item" data-page="page-services">
+        <span class="icon">💊</span> Услуги и цены
+      </button>
+      <button class="nav-item" data-page="page-org">
+        <span class="icon">🏗️</span> Оргструктура
+      </button>
+      <button class="nav-item" data-page="page-roadmap">
+        <span class="icon">🗺️</span> Дорожная карта
+      </button>
+      <button class="nav-item" data-page="page-alerts">
+        <span class="icon">🔔</span> Сигналы тревоги
+        <span class="badge" id="alert-badge">—</span>
+      </button>
+    </div>
+
+    <div class="sidebar-footer">
+      <strong>Колл-центр:</strong> +7 (707) 900-88-20<br>
+      Пн–Пт 08:00–20:00 · Сб 09:00–15:00
+    </div>
+  </aside>
+
+  <!-- ===== MAIN ===== -->
+  <main class="main">
+    <div class="topbar">
+      <div class="topbar-title">Обзор сети</div>
+      <span id="topbar-date" class="topbar-meta"></span>
+      <span class="topbar-tag">8 клиник · 77 кресел</span>
+    </div>
+
+    <!-- ===== OVERVIEW ===== -->
+    <div id="page-overview" class="page active">
+      <!-- Hero stats -->
+      <div class="hero-strip">
+        <div class="hero-stat">
+          <div class="hero-num">33</div>
+          <div class="hero-label">года на рынке</div>
+        </div>
+        <div class="hero-sep"></div>
+        <div class="hero-stat">
+          <div class="hero-num">200+</div>
+          <div class="hero-label">врачей</div>
+        </div>
+        <div class="hero-sep"></div>
+        <div class="hero-stat">
+          <div class="hero-num">1 250 000</div>
+          <div class="hero-label">случаев кариеса</div>
+        </div>
+        <div class="hero-sep"></div>
+        <div class="hero-stat">
+          <div class="hero-num">15 000</div>
+          <div class="hero-label">имплантов</div>
+        </div>
+        <div class="hero-sep"></div>
+        <div class="hero-stat">
+          <div class="hero-num">8</div>
+          <div class="hero-label">клиник · 3 города</div>
+        </div>
+        <div class="hero-sep"></div>
+        <div class="hero-stat">
+          <div class="hero-num">77</div>
+          <div class="hero-label">кресел всего</div>
+        </div>
+      </div>
+
+      <div id="kpi-cards" class="kpi-grid"></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h2>📊 Выручка и средний чек</h2>
+            <span class="card-sub">12 месяцев</span>
+          </div>
+          <div class="card-body"><canvas id="revenueChart" height="220"></canvas></div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h2>👥 Пациенты и загрузка кресел</h2>
+            <span class="card-sub">12 месяцев</span>
+          </div>
+          <div class="card-body"><canvas id="patientsChart" height="220"></canvas></div>
+        </div>
+      </div>
+
+      <div class="grid-2-1">
+        <div class="card">
+          <div class="card-header"><h2>🎯 Целевые показатели (PRD §8)</h2></div>
+          <div class="card-body">
+            <table class="data-table">
+              <thead>
+                <tr><th>Метрика</th><th>Базовая</th><th>6 мес.</th><th>12 мес.</th><th>18 мес.</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Первичных обращений/мес.</td><td>320</td><td>+20%</td><td>+40%</td><td>+60%</td></tr>
+                <tr><td>Конверсия звонок → запись</td><td>52%</td><td>60%</td><td>70%</td><td>75%</td></tr>
+                <tr><td>No-show rate</td><td>18%</td><td>15%</td><td>12%</td><td>10%</td></tr>
+                <tr><td>Загрузка кресел</td><td>62%</td><td>70%</td><td>80%</td><td>85%</td></tr>
+                <tr><td>Выручка на кресло/день</td><td>Баз.</td><td>+10%</td><td>+20%</td><td>+35%</td></tr>
+                <tr><td>Средний чек</td><td>—</td><td>—</td><td>+15%</td><td>+25%</td></tr>
+                <tr><td>Рейтинг на картах</td><td>4.4 ★</td><td>4.7</td><td>4.8</td><td>4.9</td></tr>
+                <tr><td>NPS сети</td><td>38</td><td>+10 п.</td><td>+20 п.</td><td>+25 п.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h2>🕸️ Факт vs Цель</h2></div>
+          <div class="card-body"><canvas id="radarChart" height="240"></canvas></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== CLINICS ===== -->
+    <div id="page-clinics" class="page">
+      <div class="page-header">
+        <div>
+          <h1>Клиники</h1>
+          <p>8 клиник · Алматы (6) · Астана (1) · Атырау (1) · 77 кресел</p>
+        </div>
+      </div>
+
+      <!-- Карточки клиник -->
+      <div id="clinic-cards" class="clinic-cards-grid"></div>
+
+      <div class="card" style="margin-bottom:20px">
+        <div class="card-header"><h2>📊 Выручка на кресло/день по клиникам</h2></div>
+        <div class="card-body"><canvas id="clinicsBarChart" height="200"></canvas></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>🏥 Сводная таблица KPI</h2>
+          <span class="card-sub">🟢 Цель достигнута · 🟡 Требует внимания · 🔴 Тревога</span>
+        </div>
+        <div class="card-body" style="overflow-x:auto">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Клиника</th><th>Город</th><th>Кресел</th>
+                <th>Первичных/мес.</th><th>Конверсия</th><th>No-show</th>
+                <th>Загрузка</th><th>Ср. чек (₸)</th><th>Выручка/кресло</th>
+                <th>NPS</th><th>Рейтинг</th>
+              </tr>
+            </thead>
+            <tbody id="clinics-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FUNNEL ===== -->
+    <div id="page-funnel" class="page">
+      <div class="page-header">
+        <div><h1>Воронка конверсии</h1><p>От входящего лида до завершённого лечения</p></div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <h2>🔽 Этапы воронки</h2>
+            <span class="card-sub">
+              <span style="display:inline-block;width:10px;height:10px;background:rgba(59,130,246,.8);border-radius:2px;margin-right:4px"></span>Факт&nbsp;
+              <span style="display:inline-block;width:10px;height:10px;background:rgba(16,185,129,.5);border-radius:2px;margin-right:4px"></span>Цель
+            </span>
+          </div>
+          <div class="card-body">
+            <div class="funnel-header">
+              <span>Этап</span><span>График</span><span style="text-align:right">Факт</span>
+              <span style="text-align:right">Цель</span><span>Конв.</span>
+            </div>
+            <div id="funnel-stages" class="funnel-wrap"></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header"><h2>📊 Факт vs Цель</h2></div>
+          <div class="card-body"><canvas id="funnelChart" height="300"></canvas></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header"><h2>💡 Критические узлы</h2></div>
+        <div class="card-body">
+          <div class="alerts-list">
+            <div class="alert-item warn">
+              <span class="alert-icon">☎️</span>
+              <div class="alert-text">
+                <strong>Конверсия звонок → запись: главный узел роста</strong>
+                <small>Текущая ~52%. Цель 70%. Каждые +10 п.п. = ~135 доп. визитов/мес. Инструменты: скрипты, прослушивание, KPI администраторов.</small>
+              </div>
+            </div>
+            <div class="alert-item warn">
+              <span class="alert-icon">📅</span>
+              <div class="alert-text">
+                <strong>No-show 18% → цель 10%</strong>
+                <small>SMS за 24ч + WhatsApp за 2ч + звонок за 1ч. Экономия ~80 потерянных визитов/мес.</small>
+              </div>
+            </div>
+            <div class="alert-item warn">
+              <span class="alert-icon">🩺</span>
+              <div class="alert-text">
+                <strong>Принятый план лечения: 60% → цель 75%</strong>
+                <small>Обучение врачей визуализации. Рассрочка 0% (3–12 мес.) уже есть — активнее предлагать.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SERVICES ===== -->
+    <div id="page-services" class="page">
+      <div class="page-header">
+        <div><h1>Услуги и цены</h1><p>Реальные данные с сайта rstom.kz</p></div>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:20px">
+        <div class="kpi-card green">
+          <div class="kpi-label">Консультация</div>
+          <div class="kpi-value" style="font-size:22px">Бесплатно</div>
+          <div class="kpi-target">+ рентген при первом приёме</div>
+        </div>
+        <div class="kpi-card blue">
+          <div class="kpi-label">Рассрочка</div>
+          <div class="kpi-value" style="font-size:22px">0%</div>
+          <div class="kpi-target">3–12 месяцев без переплат</div>
+        </div>
+        <div class="kpi-card purple">
+          <div class="kpi-label">Импланты — гарантия</div>
+          <div class="kpi-value" style="font-size:22px">Пожиз.</div>
+          <div class="kpi-target">Пломбы 2 г · Коронки 5 лет</div>
+        </div>
+      </div>
+
+      <div id="services-grid" class="services-section"></div>
+
+      <div class="card">
+        <div class="card-header"><h2>📊 Маржинальность направлений</h2></div>
+        <div class="card-body"><canvas id="servicesChart" height="220"></canvas></div>
+      </div>
+    </div>
+
+    <!-- ===== ORG ===== -->
+    <div id="page-org" class="page">
+      <div class="page-header">
+        <div><h1>Оргструктура</h1><p>Целевая схема управления сетью «Рахат»</p></div>
+      </div>
+      <div class="card" style="margin-bottom:20px">
+        <div class="card-header"><h2>🏗️ Схема управления</h2><span class="card-sub">Нажмите на блок для подробностей</span></div>
+        <div class="card-body">
+          <div class="org-wrap">
+            <div class="org-chart">
+              <div class="org-level">
+                <div class="org-node ceo" style="min-width:200px">
+                  <div class="org-node-role">Собственник</div>
+                  <div class="org-node-name">Совет / Владелец</div>
+                </div>
+              </div>
+              <div class="org-level">
+                <div class="org-node ceo" style="min-width:230px">
+                  <div class="org-line"></div>
+                  <div class="org-node-role">Стратегия · P&L сети</div>
+                  <div class="org-node-name">Генеральный директор</div>
+                  <div class="org-node-kpi">KPI: EBITDA · NPS · доля рынка</div>
+                </div>
+              </div>
+              <div class="org-level">
+                <div class="org-node c-level">
+                  <div class="org-line"></div>
+                  <div class="org-node-role">Операции</div>
+                  <div class="org-node-name">COO</div>
+                  <div class="org-node-kpi">Загрузка ≥80% · стандарты · IT</div>
+                </div>
+                <div class="org-node c-level">
+                  <div class="org-line"></div>
+                  <div class="org-node-role">Маркетинг</div>
+                  <div class="org-node-name">CMO</div>
+                  <div class="org-node-kpi">Трафик · CRM · репутация</div>
+                </div>
+                <div class="org-node c-level">
+                  <div class="org-line"></div>
+                  <div class="org-node-role">Финансы</div>
+                  <div class="org-node-name">CFO</div>
+                  <div class="org-node-kpi">P&L · рассрочки · бюджет</div>
+                </div>
+                <div class="org-node c-level">
+                  <div class="org-line"></div>
+                  <div class="org-node-role">Медицина</div>
+                  <div class="org-node-name">Медицинский директор</div>
+                  <div class="org-node-kpi">Протоколы · 200+ врачей</div>
+                </div>
+              </div>
+              <div class="org-level">
+                <div class="org-node manager" style="min-width:220px">
+                  <div class="org-line"></div>
+                  <div class="org-node-role">Управление</div>
+                  <div class="org-node-name">Управляющие клиниками</div>
+                  <div class="org-node-kpi">P&L точки · NPS · загрузка кресел</div>
+                </div>
+              </div>
+              <div class="org-level" style="flex-wrap:wrap;gap:8px;max-width:900px;margin:0 auto">
+                <div class="org-node clinic"><div class="org-line"></div><div class="org-node-role">Алматы ×6</div><div class="org-node-name">Чайковского · Нурлы-Тау · Абая · Жетысу · Таугуль · Зорге</div></div>
+                <div class="org-node clinic"><div class="org-line"></div><div class="org-node-role">Астана ×1</div><div class="org-node-name">ЖК Москва</div></div>
+                <div class="org-node clinic"><div class="org-line"></div><div class="org-node-role">Атырау ×1</div><div class="org-node-name">Утемисова 125Б</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header"><h2>📋 Роли и KPI</h2></div>
+        <div class="card-body" style="overflow-x:auto">
+          <table class="data-table">
+            <thead><tr><th>Роль</th><th>Зона ответственности</th><th>Ключевые KPI</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Генеральный директор</strong></td><td>Стратегия, P&L сети, партнёрства ДМС, M&A</td><td><span class="pill pill-blue">EBITDA</span> <span class="pill pill-blue">NPS сети</span> <span class="pill pill-blue">Доля рынка</span></td></tr>
+              <tr><td><strong>COO</strong></td><td>Стандарты, расписание, IT (МИС), закупки</td><td><span class="pill pill-green">Загрузка ≥80%</span> <span class="pill pill-green">Стандарты</span></td></tr>
+              <tr><td><strong>CMO</strong></td><td>Трафик, CRM, репутация, бренд «33 года»</td><td><span class="pill pill-orange">CPL/CPA</span> <span class="pill pill-orange">Конверсия лид→запись</span></td></tr>
+              <tr><td><strong>Медицинский директор</strong></td><td>Протоколы, найм 200+ врачей, лицензии</td><td><span class="pill pill-purple">Клин. качество</span> <span class="pill pill-purple">Отток ≤10%</span></td></tr>
+              <tr><td><strong>Управляющий клиники</strong></td><td>P&L точки, персонал, клиентский опыт</td><td><span class="pill pill-green">Выручка</span> <span class="pill pill-green">NPS</span> <span class="pill pill-green">Загрузка</span></td></tr>
+              <tr><td><strong>Администратор</strong></td><td>Входящие звонки, запись, no-show</td><td><span class="pill pill-orange">Конверсия ≥70%</span> <span class="pill pill-orange">No-show ≤10%</span> <span class="pill pill-orange">Ответ ≤30с</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== ROADMAP ===== -->
+    <div id="page-roadmap" class="page">
+      <div class="page-header">
+        <div><h1>Дорожная карта</h1><p>3 фазы · 24 месяца трансформации</p></div>
+      </div>
+      <div class="grid-3" style="margin-bottom:20px">
+        <div class="kpi-card blue"><div class="kpi-label">Фаза 1: Фундамент</div><div class="kpi-value" style="font-size:20px">Мес. 1–3</div><div class="kpi-target">8 задач · 3 выполнено</div></div>
+        <div class="kpi-card green"><div class="kpi-label">Фаза 2: Рост потока</div><div class="kpi-value" style="font-size:20px">Мес. 4–9</div><div class="kpi-target">7 задач · запланировано</div></div>
+        <div class="kpi-card purple"><div class="kpi-label">Фаза 3: Лидерство</div><div class="kpi-value" style="font-size:20px">Мес. 10–24</div><div class="kpi-target">4 задачи · долгосрок</div></div>
+      </div>
+      <div class="card">
+        <div class="card-header"><h2>🗺️ Все задачи</h2><span class="card-sub">19 задач · 3 фазы</span></div>
+        <div class="card-body"><div id="roadmap-content" class="roadmap-wrap"></div></div>
+      </div>
+    </div>
+
+    <!-- ===== ALERTS ===== -->
+    <div id="page-alerts" class="page">
+      <div class="page-header">
+        <div><h1>Сигналы тревоги</h1><p>Автоматический мониторинг KPI по всем 8 клиникам</p></div>
+      </div>
+      <div class="grid-3" style="margin-bottom:20px">
+        <div class="kpi-card red"><div class="kpi-label">Конверсия звонок → запись</div><div class="kpi-value" style="font-size:20px">&lt; 50%</div><div class="kpi-target">Экстренный разбор</div></div>
+        <div class="kpi-card red"><div class="kpi-label">No-show rate</div><div class="kpi-value" style="font-size:20px">&gt; 20%</div><div class="kpi-target">2 месяца подряд = эскалация</div></div>
+        <div class="kpi-card red"><div class="kpi-label">Загрузка кресел</div><div class="kpi-value" style="font-size:20px">&lt; 60%</div><div class="kpi-target">Реактивация базы</div></div>
+      </div>
+      <div class="card">
+        <div class="card-header"><h2>🔔 Текущие сигналы</h2><span class="card-sub">по всем 8 клиникам</span></div>
+        <div class="card-body"><div id="alerts-list" class="alerts-list"></div></div>
+      </div>
+    </div>
+
+  </main>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,547 @@
+{
+  "generated_at": "2026-06-24T11:37:01.931468",
+  "brand": {
+    "name": "Рахат",
+    "full_name": "Стоматологическая сеть «Рахат»",
+    "founded": 1993,
+    "years": 33,
+    "slogan": "Лучшая клиника Казахстана",
+    "total_chairs": 77,
+    "total_clinics": 8,
+    "cities": [
+      "Алматы",
+      "Астана",
+      "Атырау"
+    ],
+    "callcenter": "+7 (707) 900-88-20",
+    "hours": "Пн–Пт 08:00–20:00 · Сб 09:00–15:00",
+    "stats": {
+      "doctors": 200,
+      "caries_treated": 1250000,
+      "canals_treated": 800000,
+      "implants": 15000
+    },
+    "guarantees": {
+      "fillings": "до 2 лет",
+      "crowns": "до 5 лет",
+      "implants": "пожизненно"
+    }
+  },
+  "kpi_monthly": {
+    "labels": [
+      "Янв",
+      "Фев",
+      "Мар",
+      "Апр",
+      "Май",
+      "Июн",
+      "Июл",
+      "Авг",
+      "Сен",
+      "Окт",
+      "Ноя",
+      "Дек"
+    ],
+    "primary_patients": [
+      327.1,
+      300.1,
+      317.8,
+      319.8,
+      352.5,
+      354.5,
+      371.9,
+      331.7,
+      356.0,
+      338.4,
+      354.7,
+      377.3
+    ],
+    "call_conversion": [
+      50.0,
+      51.2,
+      53.5,
+      53.5,
+      52.6,
+      54.6,
+      56.0,
+      52.9,
+      56.9,
+      56.9,
+      55.8,
+      55.4
+    ],
+    "noshow_rate": [
+      19.0,
+      17.3,
+      16.4,
+      16.1,
+      17.2,
+      16.4,
+      16.4,
+      16.0,
+      15.3,
+      15.7,
+      14.4,
+      14.4
+    ],
+    "chair_load": [
+      63.6,
+      63.3,
+      65.3,
+      64.6,
+      66.0,
+      63.3,
+      65.0,
+      66.1,
+      65.7,
+      67.4,
+      67.4,
+      69.2
+    ],
+    "avg_check": [
+      4865.1,
+      4782.5,
+      4832.9,
+      4801.8,
+      4878.5,
+      5265.1,
+      5170.7,
+      5202.4,
+      5026.8,
+      5370.0,
+      5123.7,
+      5290.7
+    ],
+    "revenue_per_chair": [
+      29644.8,
+      28826.3,
+      28900.5,
+      29707.0,
+      30637.1,
+      30781.1,
+      29185.9,
+      28828.8,
+      30240.7,
+      30439.5,
+      30604.0,
+      33806.0
+    ],
+    "nps": [
+      40.0,
+      37.6,
+      40.1,
+      39.3,
+      43.0,
+      41.0,
+      40.6,
+      41.1,
+      43.7,
+      42.6,
+      45.4,
+      48.1
+    ],
+    "rating": [
+      4.4,
+      4.4,
+      4.5,
+      4.4,
+      4.4,
+      4.4,
+      4.4,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.5
+    ]
+  },
+  "clinics": [
+    {
+      "id": 1,
+      "name": "Чайковского 15а",
+      "address": "ул. Чайковского, 15а",
+      "city": "Алматы",
+      "phone": "+7 (707) 900-88-72",
+      "chairs": 16,
+      "primary_patients": 439,
+      "call_conversion": 60.2,
+      "noshow_rate": 21.6,
+      "chair_load": 78.7,
+      "avg_check": 18752,
+      "revenue_per_chair": 144166,
+      "nps": 35,
+      "rating": 4.8,
+      "active_staff": 25
+    },
+    {
+      "id": 2,
+      "name": "Нурлы-Тау",
+      "address": "пр. Аль-Фараби 17, БЦ Нурлы-Тау 4Б",
+      "city": "Алматы",
+      "phone": "+7 (707) 900-88-74",
+      "chairs": 9,
+      "primary_patients": 336,
+      "call_conversion": 65.7,
+      "noshow_rate": 13.4,
+      "chair_load": 65.0,
+      "avg_check": 28365,
+      "revenue_per_chair": 114470,
+      "nps": 28,
+      "rating": 5.0,
+      "active_staff": 16
+    },
+    {
+      "id": 3,
+      "name": "Абая 58А",
+      "address": "пр. Абая, 58А",
+      "city": "Алматы",
+      "phone": "+7 (707) 900-88-20",
+      "chairs": 11,
+      "primary_patients": 456,
+      "call_conversion": 65.5,
+      "noshow_rate": 15.6,
+      "chair_load": 60.6,
+      "avg_check": 37558,
+      "revenue_per_chair": 165319,
+      "nps": 68,
+      "rating": 4.7,
+      "active_staff": 14
+    },
+    {
+      "id": 4,
+      "name": "Жетысу-3",
+      "address": "мкр. Жетысу-3, дом 2а",
+      "city": "Алматы",
+      "phone": "+7 (707) 900-88-26",
+      "chairs": 8,
+      "primary_patients": 278,
+      "call_conversion": 56.6,
+      "noshow_rate": 11.1,
+      "chair_load": 80.9,
+      "avg_check": 52757,
+      "revenue_per_chair": 175388,
+      "nps": 28,
+      "rating": 4.7,
+      "active_staff": 23
+    },
+    {
+      "id": 5,
+      "name": "Таугуль",
+      "address": "мкр. Таугуль, дом 46/1",
+      "city": "Алматы",
+      "phone": "+7 (707) 900-88-25",
+      "chairs": 7,
+      "primary_patients": 209,
+      "call_conversion": 50.6,
+      "noshow_rate": 13.7,
+      "chair_load": 81.6,
+      "avg_check": 38153,
+      "revenue_per_chair": 86385,
+      "nps": 31,
+      "rating": 4.5,
+      "active_staff": 26
+    },
+    {
+      "id": 6,
+      "name": "Зорге 8а",
+      "address": "ул. Р. Зорге, 8а",
+      "city": "Алматы",
+      "phone": "+7 (707) 900-88-35",
+      "chairs": 9,
+      "primary_patients": 240,
+      "call_conversion": 50.0,
+      "noshow_rate": 15.3,
+      "chair_load": 59.7,
+      "avg_check": 52911,
+      "revenue_per_chair": 155379,
+      "nps": 36,
+      "rating": 4.4,
+      "active_staff": 23
+    },
+    {
+      "id": 7,
+      "name": "Астана",
+      "address": "ЖК «Москва»",
+      "city": "Астана",
+      "phone": "+7 (707) 900-88-15",
+      "chairs": 8,
+      "primary_patients": 284,
+      "call_conversion": 54.1,
+      "noshow_rate": 20.3,
+      "chair_load": 68.2,
+      "avg_check": 31880,
+      "revenue_per_chair": 176754,
+      "nps": 62,
+      "rating": 4.8,
+      "active_staff": 30
+    },
+    {
+      "id": 8,
+      "name": "Атырау",
+      "address": "ул. М. Утемисова, 125Б",
+      "city": "Атырау",
+      "phone": "+7 (707) 900-88-16",
+      "chairs": 9,
+      "primary_patients": 302,
+      "call_conversion": 64.4,
+      "noshow_rate": 14.2,
+      "chair_load": 74.1,
+      "avg_check": 42472,
+      "revenue_per_chair": 112422,
+      "nps": 61,
+      "rating": 4.6,
+      "active_staff": 15
+    }
+  ],
+  "funnel": {
+    "stages": [
+      "Входящий лид",
+      "Ответ ≤ 30 сек",
+      "Запись на приём",
+      "Подтверждение (no-show)",
+      "Первичный приём",
+      "Принятый план лечения",
+      "Завершение лечения"
+    ],
+    "current": [
+      1000,
+      870,
+      530,
+      477,
+      429,
+      300,
+      240
+    ],
+    "target": [
+      1000,
+      950,
+      700,
+      630,
+      567,
+      425,
+      355
+    ]
+  },
+  "services": [
+    {
+      "category": "Диагностика",
+      "name": "Консультация врача",
+      "price": 0,
+      "price_label": "Бесплатно"
+    },
+    {
+      "category": "Диагностика",
+      "name": "3D-снимок",
+      "price": 5000,
+      "price_label": "от 5 000 ₸"
+    },
+    {
+      "category": "Диагностика",
+      "name": "Панорамный снимок",
+      "price": 5000,
+      "price_label": "5 000 ₸"
+    },
+    {
+      "category": "Лечение",
+      "name": "Лечение кариеса",
+      "price": 20000,
+      "price_label": "от 20 000 ₸"
+    },
+    {
+      "category": "Лечение",
+      "name": "Лечение корневых каналов",
+      "price": 30000,
+      "price_label": "от 30 000 ₸"
+    },
+    {
+      "category": "Лечение",
+      "name": "Удаление зуба",
+      "price": 12000,
+      "price_label": "от 12 000 ₸"
+    },
+    {
+      "category": "Гигиена",
+      "name": "Профгигиена",
+      "price": 25000,
+      "price_label": "от 25 000 ₸"
+    },
+    {
+      "category": "Гигиена",
+      "name": "Отбеливание зубов",
+      "price": 110000,
+      "price_label": "от 110 000 ₸"
+    },
+    {
+      "category": "Детская",
+      "name": "Лечение молочных зубов",
+      "price": 16000,
+      "price_label": "от 16 000 ₸"
+    },
+    {
+      "category": "Имплантация",
+      "name": "Имплантация зуба",
+      "price": 75000,
+      "price_label": "от 75 000 ₸"
+    },
+    {
+      "category": "Ортодонтия",
+      "name": "Брекеты",
+      "price": 150000,
+      "price_label": "от 150 000 ₸"
+    },
+    {
+      "category": "Ортопедия",
+      "name": "Коронка",
+      "price": 45000,
+      "price_label": "от 45 000 ₸"
+    }
+  ],
+  "roadmap": {
+    "phases": [
+      {
+        "name": "Фаза 1: Фундамент",
+        "months": "1–3",
+        "color": "#3B82F6",
+        "tasks": [
+          {
+            "task": "Аудит оргструктуры и P&L всех 8 клиник",
+            "owner": "Генеральный директор",
+            "month": 1,
+            "status": "done"
+          },
+          {
+            "task": "Назначение управляющих клиниками",
+            "owner": "COO",
+            "month": 1,
+            "status": "done"
+          },
+          {
+            "task": "Аудит источников трафика и конверсии",
+            "owner": "CMO",
+            "month": 1,
+            "status": "done"
+          },
+          {
+            "task": "Внедрение единой МИС",
+            "owner": "COO + IT",
+            "month": 3,
+            "status": "in_progress"
+          },
+          {
+            "task": "Скрипты для администраторов",
+            "owner": "CMO",
+            "month": 2,
+            "status": "in_progress"
+          },
+          {
+            "task": "Автоматизация сбора отзывов",
+            "owner": "CMO",
+            "month": 2,
+            "status": "todo"
+          },
+          {
+            "task": "Реактивация базы (1-я волна)",
+            "owner": "CMO",
+            "month": 3,
+            "status": "todo"
+          },
+          {
+            "task": "Система мотивации врачей",
+            "owner": "Мед. директор + CFO",
+            "month": 3,
+            "status": "todo"
+          }
+        ]
+      },
+      {
+        "name": "Фаза 2: Рост потока",
+        "months": "4–9",
+        "color": "#10B981",
+        "tasks": [
+          {
+            "task": "Digital-реклама (контекст + SEO)",
+            "owner": "CMO",
+            "month": 4,
+            "status": "todo"
+          },
+          {
+            "task": "Реферальная программа",
+            "owner": "CMO",
+            "month": 4,
+            "status": "todo"
+          },
+          {
+            "task": "Переговоры с ДМС и корпорат. клиентами",
+            "owner": "Генеральный директор",
+            "month": 6,
+            "status": "todo"
+          },
+          {
+            "task": "Программа абонементов",
+            "owner": "CMO + CFO",
+            "month": 5,
+            "status": "todo"
+          },
+          {
+            "task": "Обучение врачей (планы лечения)",
+            "owner": "Мед. директор",
+            "month": 6,
+            "status": "todo"
+          },
+          {
+            "task": "Расширение часов работы топ-клиник",
+            "owner": "COO",
+            "month": 6,
+            "status": "todo"
+          },
+          {
+            "task": "Бренд-кампания «33 года рядом»",
+            "owner": "CMO",
+            "month": 7,
+            "status": "todo"
+          }
+        ]
+      },
+      {
+        "name": "Фаза 3: Лидерство",
+        "months": "10–24",
+        "color": "#8B5CF6",
+        "tasks": [
+          {
+            "task": "Анализ результатов и корректировка",
+            "owner": "Генеральный директор",
+            "month": 10,
+            "status": "todo"
+          },
+          {
+            "task": "Масштабирование лучших практик",
+            "owner": "COO",
+            "month": 12,
+            "status": "todo"
+          },
+          {
+            "task": "Развитие высокомаржинальных направлений",
+            "owner": "Мед. директор",
+            "month": 18,
+            "status": "todo"
+          },
+          {
+            "task": "Оценка расширения сети",
+            "owner": "Генеральный директор",
+            "month": 24,
+            "status": "todo"
+          }
+        ]
+      }
+    ]
+  },
+  "targets": {
+    "primary_patients_12m": 40,
+    "call_conversion_12m": 70,
+    "noshow_12m": 12,
+    "chair_load_12m": 80,
+    "revenue_per_chair_18m": 35,
+    "avg_check_12m": 15,
+    "rating_12m": 4.8
+  }
+}
