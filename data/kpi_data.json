@@ -1,17 +1,16 @@
 {
-  "generated_at": "2026-06-24T11:37:01.931468",
+  "generated_at": "2026-06-24T11:59:48.815637",
   "brand": {
     "name": "Рахат",
     "full_name": "Стоматологическая сеть «Рахат»",
     "founded": 1993,
     "years": 33,
     "slogan": "Лучшая клиника Казахстана",
-    "total_chairs": 77,
-    "total_clinics": 8,
+    "total_chairs": 68,
+    "total_clinics": 7,
     "cities": [
       "Алматы",
-      "Астана",
-      "Атырау"
+      "Астана"
     ],
     "callcenter": "+7 (707) 900-88-20",
     "hours": "Пн–Пт 08:00–20:00 · Сб 09:00–15:00",
@@ -274,23 +273,6 @@
       "nps": 62,
       "rating": 4.8,
       "active_staff": 30
-    },
-    {
-      "id": 8,
-      "name": "Атырау",
-      "address": "ул. М. Утемисова, 125Б",
-      "city": "Атырау",
-      "phone": "+7 (707) 900-88-16",
-      "chairs": 9,
-      "primary_patients": 302,
-      "call_conversion": 64.4,
-      "noshow_rate": 14.2,
-      "chair_load": 74.1,
-      "avg_check": 42472,
-      "revenue_per_chair": 112422,
-      "nps": 61,
-      "rating": 4.6,
-      "active_staff": 15
     }
   ],
   "funnel": {

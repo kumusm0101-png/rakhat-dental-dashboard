@@ -21,7 +21,6 @@ CLINICS = [
     {"id": 5, "name": "Таугуль",                "address": "мкр. Таугуль, дом 46/1",                  "city": "Алматы",  "phone": "+7 (707) 900-88-25", "chairs": 7},
     {"id": 6, "name": "Зорге 8а",               "address": "ул. Р. Зорге, 8а",                        "city": "Алматы",  "phone": "+7 (707) 900-88-35", "chairs": 9},
     {"id": 7, "name": "Астана",                 "address": "ЖК «Москва»",                             "city": "Астана",  "phone": "+7 (707) 900-88-15", "chairs": 8},
-    {"id": 8, "name": "Атырау",                 "address": "ул. М. Утемисова, 125Б",                  "city": "Атырау",  "phone": "+7 (707) 900-88-16", "chairs": 9},
 ]
 
 def gen_series(base, growth_pct, months=12, noise=0.05):
@@ -144,7 +143,7 @@ output = {
         "slogan": "Лучшая клиника Казахстана",
         "total_chairs": sum(c["chairs"] for c in CLINICS),
         "total_clinics": len(CLINICS),
-        "cities": ["Алматы", "Астана", "Атырау"],
+        "cities": ["Алматы", "Астана"],
         "callcenter": "+7 (707) 900-88-20",
         "hours": "Пн–Пт 08:00–20:00 · Сб 09:00–15:00",
         "stats": {
